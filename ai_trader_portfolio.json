@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 401.14291354741806,
+  "current_cash_eur": 271.71291354741805,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-11-29T23:16:01.456706+00:00",
       "entry_price": 1489.06,
-      "current_price": 1536.01,
+      "current_price": 1531.94,
       "peak_price": 1538.23,
       "trough_price": 1489.06,
       "value_eur": 49.97,
@@ -22,6 +22,20 @@
       "tp1_fee_eur": 0.1,
       "tp1_net_pnl_eur": 1.44,
       "tp1_sold_value_eur": 49.97
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-11-30T05:45:59.204984+00:00",
+      "entry_price": 55009.05,
+      "current_price": 55009.05,
+      "peak_price": 55009.05,
+      "trough_price": 55009.05,
+      "value_eur": 129.3,
+      "initial_value_eur": 129.3,
+      "fee_paid": 0.13,
+      "tp1_done": false,
+      "invalidation": 53083.73,
+      "entry_reasoning": "5m candles hit the lower Bollinger band (BB%\u22480.31) and rebounded with higher closes, while the 1d macro trend is up, creating a clear BB\u2011bounce entry"
     }
   ],
   "closed_trades": [
@@ -2132,11 +2146,11 @@
       "reasoning": "[OVERLAY] STALL EXIT: 20h old at -0.1% \u2014 thesis dead, freeing capital"
     }
   ],
-  "total_trades": 144,
+  "total_trades": 145,
   "win_rate": 40.55944055944056,
   "total_pnl_eur": -48.83000000000001,
   "total_pnl_percent": -9.47,
-  "total_fees_paid_eur": 32.160000000000046,
+  "total_fees_paid_eur": 32.29000000000005,
   "last_digest_date": "2026-11-30",
   "last_hold_email_ts": 1796013958.3696375,
   "cb_date": "2026-11-30",
