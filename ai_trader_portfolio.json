@@ -1,21 +1,27 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 349.68192634743957,
+  "current_cash_eur": 401.14291354741806,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-11-29T23:16:01.456706+00:00",
       "entry_price": 1489.06,
-      "current_price": 1530.65,
-      "peak_price": 1530.65,
+      "current_price": 1534.98,
+      "peak_price": 1534.98,
       "trough_price": 1489.06,
-      "value_eur": 99.94,
+      "value_eur": 49.97,
       "initial_value_eur": 99.94,
-      "fee_paid": 0.1,
-      "tp1_done": false,
+      "fee_paid": 0.05,
+      "tp1_done": true,
       "invalidation": 1422.05,
-      "entry_reasoning": "15m shows oversold RSI (18.9) and price at lower BB band; 5m candles rebounded from a dip (23:10 low 1487.49) to a bullish close at 1489.06 with moderate volume, aligning with a daily oversold macro trend for a potential reversal entry"
+      "entry_reasoning": "15m shows oversold RSI (18.9) and price at lower BB band; 5m candles rebounded from a dip (23:10 low 1487.49) to a bullish close at 1489.06 with moderate volume, aligning with a daily oversold macro trend for a potential reversal entry",
+      "tp1_price": 1534.98,
+      "tp1_time": "2026-11-30T03:15:55.108432+00:00",
+      "tp1_pnl_eur": 1.54,
+      "tp1_fee_eur": 0.1,
+      "tp1_net_pnl_eur": 1.44,
+      "tp1_sold_value_eur": 49.97
     }
   ],
   "closed_trades": [
@@ -2128,9 +2134,9 @@
   ],
   "total_trades": 144,
   "win_rate": 40.55944055944056,
-  "total_pnl_eur": -50.27000000000001,
-  "total_pnl_percent": -10.06,
-  "total_fees_paid_eur": 32.11000000000005,
+  "total_pnl_eur": -48.83000000000001,
+  "total_pnl_percent": -9.47,
+  "total_fees_paid_eur": 32.160000000000046,
   "last_digest_date": "2026-11-30",
   "last_hold_email_ts": 1796005882.158012,
   "cb_date": "2026-11-30",
