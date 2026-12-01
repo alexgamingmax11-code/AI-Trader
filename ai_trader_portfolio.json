@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 404.8616788559993,
+  "current_cash_eur": 304.4816788559993,
   "positions": [
     {
       "symbol": "SOL-EUR",
       "entry_time": "2026-11-30T19:16:05.105603+00:00",
       "entry_price": 64.664,
-      "current_price": 66.936,
+      "current_price": 66.888,
       "peak_price": 67.829,
       "trough_price": 64.554,
       "value_eur": 44.84,
@@ -22,6 +22,20 @@
       "tp1_fee_eur": 0.09,
       "tp1_net_pnl_eur": 1.33,
       "tp1_sold_value_eur": 44.84
+    },
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-01T08:31:17.409110+00:00",
+      "entry_price": 1553.45,
+      "current_price": 1553.45,
+      "peak_price": 1553.45,
+      "trough_price": 1553.45,
+      "value_eur": 100.28,
+      "initial_value_eur": 100.28,
+      "fee_paid": 0.1,
+      "tp1_done": false,
+      "invalidation": 1483.54,
+      "entry_reasoning": "Daily macro shows an UP trend, 15\u2011minute BB%b is in the lower\u2011band zone (0.16) and the 5\u2011minute candle at 08:30 bounced higher from the lower\u2011band low (1550.61 \u2192 1553.45), indicating a BB\u2011bounce entry with emerging bullish momentum."
     }
   ],
   "closed_trades": [
@@ -2166,11 +2180,11 @@
       "reasoning": "The entry thesis of a 'BB-bounce' is broken as 5m candles show structural breakdown (lower highs from 54295 to 53833) and continued downtrend instead of a rebound, aligning with the 1d macro DOWN trend and hard stop proximity."
     }
   ],
-  "total_trades": 146,
+  "total_trades": 147,
   "win_rate": 40.689655172413794,
   "total_pnl_eur": -50.240000000000016,
   "total_pnl_percent": -9.78,
-  "total_fees_paid_eur": 32.61000000000005,
+  "total_fees_paid_eur": 32.71000000000005,
   "last_digest_date": "2026-12-01",
   "last_hold_email_ts": 1796111158.9168174,
   "cb_date": "2026-12-01",
