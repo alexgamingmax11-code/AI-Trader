@@ -1,43 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 304.4816788559993,
-  "positions": [
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-11-30T19:16:05.105603+00:00",
-      "entry_price": 64.664,
-      "current_price": 67.214,
-      "peak_price": 67.906,
-      "trough_price": 64.554,
-      "value_eur": 44.84,
-      "initial_value_eur": 89.68,
-      "fee_paid": 0.05,
-      "tp1_done": true,
-      "invalidation": 61.43,
-      "entry_reasoning": "Daily macro shows an uptrend (7d UP) with price near the low of its 30\u2011day range, 15\u2011minute chart is at the lower Bollinger band (BB%b\u22480.09) and 5\u2011minute candles just bounced from a 64.60 low back to 64.66, confirming a BB bounce entry.",
-      "tp1_price": 66.713,
-      "tp1_time": "2026-11-30T23:45:59.786347+00:00",
-      "tp1_pnl_eur": 1.42,
-      "tp1_fee_eur": 0.09,
-      "tp1_net_pnl_eur": 1.33,
-      "tp1_sold_value_eur": 44.84
-    },
-    {
-      "symbol": "ETH-EUR",
-      "entry_time": "2026-12-01T08:31:17.409110+00:00",
-      "entry_price": 1553.45,
-      "current_price": 1544.36,
-      "peak_price": 1572.63,
-      "trough_price": 1543.09,
-      "value_eur": 100.28,
-      "initial_value_eur": 100.28,
-      "fee_paid": 0.1,
-      "tp1_done": false,
-      "invalidation": 1483.54,
-      "entry_reasoning": "Daily macro shows an UP trend, 15\u2011minute BB%b is in the lower\u2011band zone (0.16) and the 5\u2011minute candle at 08:30 bounced higher from the lower\u2011band low (1550.61 \u2192 1553.45), indicating a BB\u2011bounce entry with emerging bullish momentum."
-    }
-  ],
+  "current_cash_eur": 448.4684179674144,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2178,21 +2143,55 @@
       "mfe_pct": 0.05,
       "mae_pct": -2.2,
       "reasoning": "The entry thesis of a 'BB-bounce' is broken as 5m candles show structural breakdown (lower highs from 54295 to 53833) and continued downtrend instead of a rebound, aligning with the 1d macro DOWN trend and hard stop proximity."
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-11-30T19:16:05.105603+00:00",
+      "exit_time": "2026-12-01T22:45:53.794470+00:00",
+      "entry_price": 64.664,
+      "exit_price": 66.427,
+      "pnl_eur": 2.64,
+      "pnl_pct": 2.94,
+      "fee_paid": 0.19,
+      "net_pnl_eur": 2.45,
+      "tp1_done": true,
+      "tp1_price": 66.713,
+      "tp1_net_pnl_eur": 1.33,
+      "mfe_pct": 5.01,
+      "mae_pct": -0.17,
+      "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 67.91"
+    },
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-01T08:31:17.409110+00:00",
+      "exit_time": "2026-12-01T22:45:59.169863+00:00",
+      "entry_price": 1553.45,
+      "exit_price": 1519.28,
+      "pnl_eur": -2.21,
+      "pnl_pct": -2.2,
+      "fee_paid": 0.2,
+      "net_pnl_eur": -2.41,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.23,
+      "mae_pct": -2.2,
+      "reasoning": "The entry thesis is broken: the 1\u2011day macro is not in an UP trend (21\u2011day down, RSI weak\u2011neutral) and the 5\u2011minute chart has made lower lows, invalidating the BB\u2011bounce bullish setup."
     }
   ],
   "total_trades": 147,
-  "win_rate": 40.689655172413794,
-  "total_pnl_eur": -50.240000000000016,
-  "total_pnl_percent": -9.78,
-  "total_fees_paid_eur": 32.71000000000005,
+  "win_rate": 40.816326530612244,
+  "total_pnl_eur": -51.530000000000015,
+  "total_pnl_percent": -10.31,
+  "total_fees_paid_eur": 32.86000000000005,
   "last_digest_date": "2026-12-01",
   "last_hold_email_ts": 1796160680.0609996,
   "cb_date": "2026-12-01",
   "cb_day_start_value": 450.9595620676781,
   "last_failure_email_ts": 1796085959.4196897,
   "cooldowns": {
-    "SOL-EUR": "2026-11-29T11:01:22.565616+00:00",
-    "ETH-EUR": "2026-11-30T18:01:32.561471+00:00",
+    "SOL-EUR": "2026-12-02T02:45:53.794512+00:00",
+    "ETH-EUR": "2026-12-02T02:45:59.169903+00:00",
     "BTC-EUR": "2026-11-30T22:16:17.970541+00:00"
   }
 }
