@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 320.2084179674144,
-  "positions": [
-    {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-02T00:45:53.088786+00:00",
-      "entry_price": 55000.0,
-      "current_price": 55088.36,
-      "peak_price": 55684.48,
-      "trough_price": 54686.61,
-      "value_eur": 128.13,
-      "initial_value_eur": 128.13,
-      "fee_paid": 0.13,
-      "tp1_done": false,
-      "invalidation": 53075.0,
-      "entry_reasoning": "15m shows OVERSOLD (RSI 27.2) and price near BB lower band; 5m candles displayed a sharp low at 54879 (00:35) followed by a bounce to 55006 (00:40) and flat at 55000, indicating a bullish reversal entry on the bounce."
-    }
-  ],
+  "current_cash_eur": 448.30649565832346,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2192,13 +2177,30 @@
       "mfe_pct": 1.23,
       "mae_pct": -2.2,
       "reasoning": "The entry thesis is broken: the 1\u2011day macro is not in an UP trend (21\u2011day down, RSI weak\u2011neutral) and the 5\u2011minute chart has made lower lows, invalidating the BB\u2011bounce bullish setup."
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-02T00:45:53.088786+00:00",
+      "exit_time": "2026-12-02T20:46:01.736941+00:00",
+      "entry_price": 55000.0,
+      "exit_price": 55042.1,
+      "pnl_eur": 0.1,
+      "pnl_pct": 0.08,
+      "fee_paid": 0.26,
+      "net_pnl_eur": -0.16,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.24,
+      "mae_pct": -0.57,
+      "reasoning": "[OVERLAY] STALL EXIT: 20h old at +0.1% \u2014 thesis dead, freeing capital"
     }
   ],
   "total_trades": 148,
-  "win_rate": 40.816326530612244,
-  "total_pnl_eur": -51.530000000000015,
-  "total_pnl_percent": -10.31,
-  "total_fees_paid_eur": 32.99000000000005,
+  "win_rate": 40.54054054054054,
+  "total_pnl_eur": -51.69000000000001,
+  "total_pnl_percent": -10.34,
+  "total_fees_paid_eur": 33.120000000000054,
   "last_digest_date": "2026-12-02",
   "last_hold_email_ts": 1796243473.9160063,
   "cb_date": "2026-12-02",
@@ -2207,6 +2209,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-02T02:45:53.794512+00:00",
     "ETH-EUR": "2026-12-02T02:45:59.169903+00:00",
-    "BTC-EUR": "2026-11-30T22:16:17.970541+00:00"
+    "BTC-EUR": "2026-12-03T00:46:01.736981+00:00"
   }
 }
