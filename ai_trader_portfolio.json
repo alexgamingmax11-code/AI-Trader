@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 318.4015179804393,
-  "positions": [
-    {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-03T11:01:33.859794+00:00",
-      "entry_price": 48950.0,
-      "current_price": 48313.18,
-      "peak_price": 48950.0,
-      "trough_price": 48313.18,
-      "value_eur": 127.41,
-      "initial_value_eur": 127.41,
-      "fee_paid": 0.13,
-      "tp1_done": false,
-      "invalidation": 47236.75,
-      "entry_reasoning": "15m oversold (RSI 21.1) and BB%b near lower band (0.14); 5m showed a bullish reversal candle (open low, close at high) suggesting a bounce off the lower band \u2013 aligns for a long entry at the pull\u2011back."
-    }
-  ],
+  "current_cash_eur": 441.11342550444334,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2226,13 +2211,30 @@
       "mfe_pct": 1.51,
       "mae_pct": -2.44,
       "reasoning": "The SOL entry thesis required a bounce off the lower Bollinger band; instead 5m candles show consecutive lower lows and no upward reversal, breaking the expected bounce and confirming structural weakness."
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-03T11:01:33.859794+00:00",
+      "exit_time": "2026-12-03T12:15:56.966507+00:00",
+      "entry_price": 48950.0,
+      "exit_price": 47191.13,
+      "pnl_eur": -4.58,
+      "pnl_pct": -3.59,
+      "fee_paid": 0.25,
+      "net_pnl_eur": -4.83,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 0.0,
+      "mae_pct": -3.59,
+      "reasoning": "[OVERLAY] HARD STOP: -3.6% breached BTC-EUR -3.5% limit"
     }
   ],
   "total_trades": 150,
-  "win_rate": 40.26845637583892,
-  "total_pnl_eur": -54.05000000000001,
-  "total_pnl_percent": -10.81,
-  "total_fees_paid_eur": 33.430000000000064,
+  "win_rate": 40.0,
+  "total_pnl_eur": -58.88000000000001,
+  "total_pnl_percent": -11.78,
+  "total_fees_paid_eur": 33.55000000000006,
   "last_digest_date": "2026-12-03",
   "last_hold_email_ts": 1796297480.5069094,
   "cb_date": "2026-12-03",
@@ -2241,6 +2243,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-03T09:45:56.702782+00:00",
     "ETH-EUR": "2026-12-02T02:45:59.169903+00:00",
-    "BTC-EUR": "2026-12-03T00:46:01.736981+00:00"
+    "BTC-EUR": "2026-12-03T16:15:56.966536+00:00"
   }
 }
