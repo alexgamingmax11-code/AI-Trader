@@ -1,29 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 398.73964389406797,
-  "positions": [
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-03T12:31:18.395570+00:00",
-      "entry_price": 58.446,
-      "current_price": 62.594,
-      "peak_price": 63.789,
-      "trough_price": 58.292,
-      "value_eur": 44.11,
-      "initial_value_eur": 88.22,
-      "fee_paid": 0.05,
-      "tp1_done": true,
-      "invalidation": 55.52,
-      "entry_reasoning": "1d macro down but RSI oversold; 15m oversold with BB%b 0.14 near lower band; 5m shows bullish reversal after sharp drop (higher high at 12:15, volume spike) indicating a BB bounce entry",
-      "tp1_price": 60.932,
-      "tp1_time": "2026-12-03T14:01:39.502196+00:00",
-      "tp1_pnl_eur": 1.88,
-      "tp1_fee_eur": 0.09,
-      "tp1_net_pnl_eur": 1.79,
-      "tp1_sold_value_eur": 44.11
-    }
-  ],
+  "current_cash_eur": 445.4215194715241,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2249,20 +2228,37 @@
       "mfe_pct": 0.0,
       "mae_pct": -3.59,
       "reasoning": "[OVERLAY] HARD STOP: -3.6% breached BTC-EUR -3.5% limit"
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-03T12:31:18.395570+00:00",
+      "exit_time": "2026-12-03T18:16:02.772833+00:00",
+      "entry_price": 58.446,
+      "exit_price": 61.92,
+      "pnl_eur": 4.5,
+      "pnl_pct": 5.1,
+      "fee_paid": 0.19,
+      "net_pnl_eur": 4.31,
+      "tp1_done": true,
+      "tp1_price": 60.932,
+      "tp1_net_pnl_eur": 1.79,
+      "mfe_pct": 9.14,
+      "mae_pct": -0.26,
+      "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 63.79"
     }
   ],
   "total_trades": 151,
-  "win_rate": 40.0,
-  "total_pnl_eur": -57.09000000000001,
-  "total_pnl_percent": -11.05,
-  "total_fees_paid_eur": 33.69000000000006,
+  "win_rate": 40.397350993377486,
+  "total_pnl_eur": -54.57000000000001,
+  "total_pnl_percent": -10.92,
+  "total_fees_paid_eur": 33.74000000000006,
   "last_digest_date": "2026-12-03",
   "last_hold_email_ts": 1796319962.8760197,
   "cb_date": "2026-12-03",
   "cb_day_start_value": 448.30649565832346,
   "last_failure_email_ts": 1796258760.150861,
   "cooldowns": {
-    "SOL-EUR": "2026-12-03T09:45:56.702782+00:00",
+    "SOL-EUR": "2026-12-03T22:16:02.772863+00:00",
     "ETH-EUR": "2026-12-02T02:45:59.169903+00:00",
     "BTC-EUR": "2026-12-03T16:15:56.966536+00:00"
   }
