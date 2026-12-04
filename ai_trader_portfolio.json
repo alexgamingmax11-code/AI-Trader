@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 441.2060176427428,
-  "positions": [],
+  "current_cash_eur": 352.8760176427428,
+  "positions": [
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-04T20:15:54.436531+00:00",
+      "entry_price": 56.854,
+      "current_price": 56.854,
+      "peak_price": 56.854,
+      "trough_price": 56.854,
+      "value_eur": 88.24,
+      "initial_value_eur": 88.24,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 54.01,
+      "entry_reasoning": "1d macro shows downtrend at daily-range low, 15m is oversold with BB%b\u22480 (lower band) and RSI 25.2, 5m candles have price touching the lower Bollinger band and showing a tentative bounce, aligning for a BB bounce entry at a clear daily-range extreme."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2264,11 +2279,11 @@
       "reasoning": "The entry thesis is invalidated because the 5m chart shows price accelerating lower (long bearish candle at 18:00) to a new structural low below the anticipated reversal zone, and the 1d/15m trends remain persistently DOWN, contradicting the 'reversal bounce' hypothesis."
     }
   ],
-  "total_trades": 152,
+  "total_trades": 153,
   "win_rate": 40.131578947368425,
   "total_pnl_eur": -58.790000000000006,
   "total_pnl_percent": -11.76,
-  "total_fees_paid_eur": 33.99000000000006,
+  "total_fees_paid_eur": 34.08000000000006,
   "last_digest_date": "2026-12-04",
   "last_hold_email_ts": 1796412680.5037136,
   "cb_date": "2026-12-04",
