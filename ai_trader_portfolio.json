@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 352.8760176427428,
-  "positions": [
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-04T20:15:54.436531+00:00",
-      "entry_price": 56.854,
-      "current_price": 56.066,
-      "peak_price": 56.854,
-      "trough_price": 55.904,
-      "value_eur": 88.24,
-      "initial_value_eur": 88.24,
-      "fee_paid": 0.09,
-      "tp1_done": false,
-      "invalidation": 54.01,
-      "entry_reasoning": "1d macro shows downtrend at daily-range low, 15m is oversold with BB%b\u22480 (lower band) and RSI 25.2, 5m candles have price touching the lower Bollinger band and showing a tentative bounce, aligning for a BB bounce entry at a clear daily-range extreme."
-    }
-  ],
+  "current_cash_eur": 438.086443294412,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2277,20 +2262,37 @@
       "mfe_pct": 2.67,
       "mae_pct": -3.12,
       "reasoning": "The entry thesis is invalidated because the 5m chart shows price accelerating lower (long bearish candle at 18:00) to a new structural low below the anticipated reversal zone, and the 1d/15m trends remain persistently DOWN, contradicting the 'reversal bounce' hypothesis."
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-04T20:15:54.436531+00:00",
+      "exit_time": "2026-12-04T22:45:57.424292+00:00",
+      "entry_price": 56.854,
+      "exit_price": 54.96,
+      "pnl_eur": -2.94,
+      "pnl_pct": -3.33,
+      "fee_paid": 0.18,
+      "net_pnl_eur": -3.12,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 0.0,
+      "mae_pct": -3.33,
+      "reasoning": "The entry thesis for a Bollinger Band bounce at a daily-range extreme is invalidated by the 5m candles showing a high-volume breakdown below the expected support level (Low of 54.86 vs Stop of 54.01) and failing to produce a recovery candle, constituting structural weakness before the hard stop is triggered."
     }
   ],
   "total_trades": 153,
-  "win_rate": 40.131578947368425,
-  "total_pnl_eur": -58.790000000000006,
-  "total_pnl_percent": -11.76,
-  "total_fees_paid_eur": 34.08000000000006,
+  "win_rate": 39.869281045751634,
+  "total_pnl_eur": -61.910000000000004,
+  "total_pnl_percent": -12.38,
+  "total_fees_paid_eur": 34.170000000000066,
   "last_digest_date": "2026-12-04",
   "last_hold_email_ts": 1796422557.9633203,
   "cb_date": "2026-12-04",
   "cb_day_start_value": 445.4215194715241,
   "last_failure_email_ts": 1796258760.150861,
   "cooldowns": {
-    "SOL-EUR": "2026-12-03T22:16:02.772863+00:00",
+    "SOL-EUR": "2026-12-05T02:45:57.424338+00:00",
     "ETH-EUR": "2026-12-02T02:45:59.169903+00:00",
     "BTC-EUR": "2026-12-04T22:01:36.789130+00:00"
   }
