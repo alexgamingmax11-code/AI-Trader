@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 429.27103420113974,
-  "positions": [],
+  "current_cash_eur": 333.78103420113973,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-05T12:31:17.210115+00:00",
+      "entry_price": 1225.64,
+      "current_price": 1225.64,
+      "peak_price": 1225.64,
+      "trough_price": 1225.64,
+      "value_eur": 95.39,
+      "initial_value_eur": 95.39,
+      "fee_paid": 0.1,
+      "tp1_done": false,
+      "invalidation": 1170.49,
+      "entry_reasoning": "1d macro is DOWN but price is at a daily-range low (0.5% above 30d low) and RSI oversold; 15m also oversold with BB%b near lower band; 5m shows a higher low at 12:30 and a small bullish candle after volume spike, indicating a bounce entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2332,11 +2347,11 @@
       "reasoning": "The 5m structure broke down through the 52.50\u201152.80 consolidation (price fell to 51.53), destroying the bullish breakout and volume expansion described in the entry thesis; the position is already >2% underwater, so the thesis is invalidated and requires exit."
     }
   ],
-  "total_trades": 156,
+  "total_trades": 157,
   "win_rate": 39.1025641025641,
   "total_pnl_eur": -70.73,
   "total_pnl_percent": -14.15,
-  "total_fees_paid_eur": 34.77000000000007,
+  "total_fees_paid_eur": 34.87000000000007,
   "last_digest_date": "2026-12-05",
   "last_hold_email_ts": 1796469374.6115756,
   "cb_date": "2026-12-05",
