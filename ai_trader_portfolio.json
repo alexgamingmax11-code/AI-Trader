@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 425.36860396061235,
-  "positions": [],
+  "current_cash_eur": 330.74860396061234,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-06T00:01:35.321004+00:00",
+      "entry_price": 1229.06,
+      "current_price": 1229.06,
+      "peak_price": 1229.06,
+      "trough_price": 1229.06,
+      "value_eur": 94.53,
+      "initial_value_eur": 94.53,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 1173.75,
+      "entry_reasoning": "Daily macro is DOWN but RSI is oversold and price is at the low end of its 30\u2011day range; 15\u2011minute shows +1% uptrend and neutral RSI; 5\u2011minute candles form higher highs and higher lows with increasing price, indicating a bullish reversal\u2014aligned entry across timeframes."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2349,15 +2364,15 @@
       "reasoning": "The entry thesis relied on a 5m higher low and bullish candle at 12:30, but this structure is broken by the immediate formation of a significant lower low (1168.50) in the 12:55 candle during a high-volume collapse, invalidating the bounce setup."
     }
   ],
-  "total_trades": 157,
+  "total_trades": 158,
   "win_rate": 38.853503184713375,
   "total_pnl_eur": -74.63000000000001,
   "total_pnl_percent": -14.93,
-  "total_fees_paid_eur": 34.96000000000007,
-  "last_digest_date": "2026-12-05",
+  "total_fees_paid_eur": 35.050000000000075,
+  "last_digest_date": "2026-12-06",
   "last_hold_email_ts": 1796513478.9270976,
-  "cb_date": "2026-12-05",
-  "cb_day_start_value": 439.026375932027,
+  "cb_date": "2026-12-06",
+  "cb_day_start_value": 425.36860396061235,
   "last_failure_email_ts": 1796479293.5342379,
   "cooldowns": {
     "SOL-EUR": "2026-12-05T14:31:12.380930+00:00",
