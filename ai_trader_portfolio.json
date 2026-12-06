@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 379.83103793454364,
+  "current_cash_eur": 293.90103793454364,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-12-06T00:01:35.321004+00:00",
       "entry_price": 1229.06,
-      "current_price": 1287.18,
+      "current_price": 1283.39,
       "peak_price": 1297.88,
       "trough_price": 1229.06,
       "value_eur": 47.27,
@@ -22,6 +22,20 @@
       "tp1_fee_eur": 0.09,
       "tp1_net_pnl_eur": 1.78,
       "tp1_sold_value_eur": 47.27
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-06T06:46:01.308498+00:00",
+      "entry_price": 54.101,
+      "current_price": 54.101,
+      "peak_price": 54.101,
+      "trough_price": 54.101,
+      "value_eur": 85.84,
+      "initial_value_eur": 85.84,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 51.4,
+      "entry_reasoning": "5\u2011min candles hit the lower Bollinger band (BB%b\u22480 at 06:35, close 53.88) and the next 5\u2011min candle rebounded to 54.17; daily macro is DOWN but price sits at the low end of the 30\u2011day range, a clear daily\u2011range extreme, supporting a bounce entry."
     }
   ],
   "closed_trades": [
@@ -2370,11 +2384,11 @@
       "reasoning": "The entry thesis relied on a 5m higher low and bullish candle at 12:30, but this structure is broken by the immediate formation of a significant lower low (1168.50) in the 12:55 candle during a high-volume collapse, invalidating the bounce setup."
     }
   ],
-  "total_trades": 158,
+  "total_trades": 159,
   "win_rate": 38.853503184713375,
   "total_pnl_eur": -72.85000000000001,
   "total_pnl_percent": -14.21,
-  "total_fees_paid_eur": 35.10000000000007,
+  "total_fees_paid_eur": 35.190000000000076,
   "last_digest_date": "2026-12-06",
   "last_hold_email_ts": 1796535075.893569,
   "cb_date": "2026-12-06",
