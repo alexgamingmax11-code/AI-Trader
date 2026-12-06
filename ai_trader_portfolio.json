@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 338.4779729265031,
+  "current_cash_eur": 383.5193198516986,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-12-06T00:01:35.321004+00:00",
       "entry_price": 1229.06,
-      "current_price": 1333.79,
+      "current_price": 1331.1,
       "peak_price": 1344.15,
       "trough_price": 1229.06,
       "value_eur": 47.27,
@@ -22,26 +22,6 @@
       "tp1_fee_eur": 0.09,
       "tp1_net_pnl_eur": 1.78,
       "tp1_sold_value_eur": 47.27
-    },
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-06T06:46:01.308498+00:00",
-      "entry_price": 54.101,
-      "current_price": 57.235,
-      "peak_price": 58.024,
-      "trough_price": 54.087,
-      "value_eur": 42.92,
-      "initial_value_eur": 85.84,
-      "fee_paid": 0.05,
-      "tp1_done": true,
-      "invalidation": 51.4,
-      "entry_reasoning": "5\u2011min candles hit the lower Bollinger band (BB%b\u22480 at 06:35, close 53.88) and the next 5\u2011min candle rebounded to 54.17; daily macro is DOWN but price sits at the low end of the 30\u2011day range, a clear daily\u2011range extreme, supporting a bounce entry.",
-      "tp1_price": 56.24,
-      "tp1_time": "2026-12-06T12:31:21.411135+00:00",
-      "tp1_pnl_eur": 1.7,
-      "tp1_fee_eur": 0.08,
-      "tp1_net_pnl_eur": 1.62,
-      "tp1_sold_value_eur": 42.92
     }
   ],
   "closed_trades": [
@@ -2388,20 +2368,37 @@
       "mfe_pct": 0.36,
       "mae_pct": -3.89,
       "reasoning": "The entry thesis relied on a 5m higher low and bullish candle at 12:30, but this structure is broken by the immediate formation of a significant lower low (1168.50) in the 12:55 candle during a high-volume collapse, invalidating the bounce setup."
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-06T06:46:01.308498+00:00",
+      "exit_time": "2026-12-06T18:31:12.229396+00:00",
+      "entry_price": 54.101,
+      "exit_price": 56.838,
+      "pnl_eur": 3.87,
+      "pnl_pct": 4.51,
+      "fee_paid": 0.18,
+      "net_pnl_eur": 3.69,
+      "tp1_done": true,
+      "tp1_price": 56.24,
+      "tp1_net_pnl_eur": 1.62,
+      "mfe_pct": 7.25,
+      "mae_pct": -0.03,
+      "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 58.02"
     }
   ],
   "total_trades": 159,
-  "win_rate": 38.853503184713375,
-  "total_pnl_eur": -71.23,
-  "total_pnl_percent": -13.24,
-  "total_fees_paid_eur": 35.230000000000075,
+  "win_rate": 39.24050632911392,
+  "total_pnl_eur": -69.16000000000001,
+  "total_pnl_percent": -13.06,
+  "total_fees_paid_eur": 35.28000000000007,
   "last_digest_date": "2026-12-06",
-  "last_hold_email_ts": 1796578275.563787,
+  "last_hold_email_ts": 1796581875.9042346,
   "cb_date": "2026-12-06",
   "cb_day_start_value": 425.36860396061235,
   "last_failure_email_ts": 1796554342.1309276,
   "cooldowns": {
-    "SOL-EUR": "2026-12-05T14:31:12.380930+00:00",
+    "SOL-EUR": "2026-12-06T22:31:12.229429+00:00",
     "ETH-EUR": "2026-12-05T17:01:34.772224+00:00",
     "BTC-EUR": "2026-12-05T06:31:12.774873+00:00"
   }
