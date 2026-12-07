@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 434.06805766759044,
-  "positions": [],
+  "current_cash_eur": 309.92805766759045,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-07T11:15:58.678574+00:00",
+      "entry_price": 43826.39,
+      "current_price": 43826.39,
+      "peak_price": 43826.39,
+      "trough_price": 43826.39,
+      "value_eur": 124.02,
+      "initial_value_eur": 124.02,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 42292.47,
+      "entry_reasoning": "1d macro is DOWN but at a clear daily-range low and RSI shows OVERSOLD; 15m BB%b is near the lower band; 5m candles displayed a bullish reversal (higher high at 10:50 and 11:10) with modest volume increase, suggesting a bounce off the lower band."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2383,11 +2398,11 @@
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 1346.15"
     }
   ],
-  "total_trades": 159,
+  "total_trades": 160,
   "win_rate": 39.62264150943396,
   "total_pnl_eur": -65.93,
   "total_pnl_percent": -13.19,
-  "total_fees_paid_eur": 35.33000000000007,
+  "total_fees_paid_eur": 35.45000000000007,
   "last_digest_date": "2026-12-07",
   "last_hold_email_ts": 1796639476.4996245,
   "cb_date": "2026-12-07",
