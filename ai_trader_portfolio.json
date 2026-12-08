@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 427.5195425012545,
-  "positions": [],
+  "current_cash_eur": 332.41954250125445,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-08T16:31:14.496493+00:00",
+      "entry_price": 1299.62,
+      "current_price": 1299.62,
+      "peak_price": 1299.62,
+      "trough_price": 1299.62,
+      "value_eur": 95.0,
+      "initial_value_eur": 95.0,
+      "fee_paid": 0.1,
+      "tp1_done": false,
+      "invalidation": 1241.14,
+      "entry_reasoning": "ETH is deeply OVERSOLD on all timeframes (15m RSI 14.0, 1d RSI 27.9) with price pinned to the lower Bollinger Band; the 5m chart shows a constructive higher-low sequence (1294.00 -> 1297.69) and a bullish candle at 16:05 with high volume (40.90) relative to neighbors, suggesting initial capitulation absorption and a potential bottoming attempt against the macro downtrend."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2417,11 +2432,11 @@
       "reasoning": "The entry thesis relied on a 'bullish candle... breaking above recent low' to confirm a bounce, but the 5m chart shows 4 consecutive bearish candles breaking to new lows (42532) with no recovery, and the 15m trend remains firmly DOWN. The structural weakness confirms the invalidation flag, requiring an early exit despite the P&L being above the sell gate threshold."
     }
   ],
-  "total_trades": 161,
+  "total_trades": 162,
   "win_rate": 39.130434782608695,
   "total_pnl_eur": -72.48000000000002,
   "total_pnl_percent": -14.5,
-  "total_fees_paid_eur": 35.81000000000006,
+  "total_fees_paid_eur": 35.91000000000006,
   "last_digest_date": "2026-12-08",
   "last_hold_email_ts": 1796741163.9761114,
   "cb_date": "2026-12-08",
