@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 307.48059714893947,
-  "positions": [
-    {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-08T00:16:02.494891+00:00",
-      "entry_price": 43658.94,
-      "current_price": 42998.03,
-      "peak_price": 44296.55,
-      "trough_price": 42950.19,
-      "value_eur": 123.04,
-      "initial_value_eur": 123.04,
-      "fee_paid": 0.12,
-      "tp1_done": false,
-      "invalidation": 42130.88,
-      "entry_reasoning": "5m bullish candle (00:05) broke above the recent low after price hit the lower Bollinger band (15m BB%b 0.15) while daily macro is oversold (RSI 22.6) and 15m trend is neutral, confirming a bounce entry."
-    }
-  ],
+  "current_cash_eur": 427.5195425012545,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2413,13 +2398,30 @@
       "mfe_pct": 0.28,
       "mae_pct": -2.57,
       "reasoning": "The BTC-EUR entry thesis cited a bullish 5m reversal, but recent 5m candles (12:40\u201113:15) show consecutive lower lows and a break of the higher\u2011high pattern, confirming structural weakness; therefore the thesis is broken and an early exit is warranted."
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-08T00:16:02.494891+00:00",
+      "exit_time": "2026-12-08T16:01:35.301481+00:00",
+      "entry_price": 43658.94,
+      "exit_price": 42636.64,
+      "pnl_eur": -2.88,
+      "pnl_pct": -2.34,
+      "fee_paid": 0.24,
+      "net_pnl_eur": -3.12,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.46,
+      "mae_pct": -2.34,
+      "reasoning": "The entry thesis relied on a 'bullish candle... breaking above recent low' to confirm a bounce, but the 5m chart shows 4 consecutive bearish candles breaking to new lows (42532) with no recovery, and the 15m trend remains firmly DOWN. The structural weakness confirms the invalidation flag, requiring an early exit despite the P&L being above the sell gate threshold."
     }
   ],
   "total_trades": 161,
-  "win_rate": 39.375,
-  "total_pnl_eur": -69.36000000000001,
-  "total_pnl_percent": -13.87,
-  "total_fees_paid_eur": 35.69000000000006,
+  "win_rate": 39.130434782608695,
+  "total_pnl_eur": -72.48000000000002,
+  "total_pnl_percent": -14.5,
+  "total_fees_paid_eur": 35.81000000000006,
   "last_digest_date": "2026-12-08",
   "last_hold_email_ts": 1796741163.9761114,
   "cb_date": "2026-12-08",
@@ -2428,6 +2430,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-06T22:31:12.229429+00:00",
     "ETH-EUR": "2026-12-07T03:01:26.025265+00:00",
-    "BTC-EUR": "2026-12-07T17:15:54.901575+00:00"
+    "BTC-EUR": "2026-12-08T20:01:35.301525+00:00"
   }
 }
