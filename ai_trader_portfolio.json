@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 426.6556776125797,
-  "positions": [],
+  "current_cash_eur": 331.7556776125797,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-10T09:16:08.559203+00:00",
+      "entry_price": 1341.06,
+      "current_price": 1341.06,
+      "peak_price": 1341.06,
+      "trough_price": 1341.06,
+      "value_eur": 94.81,
+      "initial_value_eur": 94.81,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 1280.71,
+      "entry_reasoning": "1d macro is UP, 15m shows oversold conditions with price at the lower Bollinger Band and RSI 26; 5m candles display a bullish reversal (higher lows from 1338.80 to 1341) with increasing volume, confirming a pull\u2011back entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2468,11 +2483,11 @@
       "reasoning": "The entry thesis is invalidated as the 5m chart shows a clear lower low (43800.00) compared to the entry zone low (approx 44100-44200) alongside a lower high, confirming a structural breakdown below the lower Bollinger Band rather than the anticipated bounce, despite 15m RSI being oversold."
     }
   ],
-  "total_trades": 164,
+  "total_trades": 165,
   "win_rate": 39.02439024390244,
   "total_pnl_eur": -73.34000000000003,
   "total_pnl_percent": -14.67,
-  "total_fees_paid_eur": 36.42000000000005,
+  "total_fees_paid_eur": 36.510000000000055,
   "last_digest_date": "2026-12-10",
   "last_hold_email_ts": 1796892365.9464643,
   "cb_date": "2026-12-10",
