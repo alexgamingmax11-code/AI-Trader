@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 429.80067562208114,
-  "positions": [],
+  "current_cash_eur": 306.8806756220811,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-10T02:01:33.047301+00:00",
+      "entry_price": 44938.49,
+      "current_price": 44938.49,
+      "peak_price": 44938.49,
+      "trough_price": 44938.49,
+      "value_eur": 122.8,
+      "initial_value_eur": 122.8,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 43365.64,
+      "entry_reasoning": "1d macro shows BTC near the low end of its 30\u2011day range and RSI oversold (29.3); 15m is also oversold (RSI 19.2) with price below the lower Bollinger band (%b -0.06); the 5m candles hit the lower band at 01:45\u201101:50 and the next candle (01:55) reversed higher, confirming a BB\u2011bounce entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2451,11 +2466,11 @@
       "reasoning": "The entry thesis required a bullish reversal candle on the 5m chart from a low of 56.66 with volume spike. Instead, the 5m candles have made lower lows (down to 55.67) and show continued downside pressure, breaking the reversal component of the thesis."
     }
   ],
-  "total_trades": 163,
+  "total_trades": 164,
   "win_rate": 39.263803680981596,
   "total_pnl_eur": -70.20000000000003,
   "total_pnl_percent": -14.04,
-  "total_fees_paid_eur": 36.18000000000006,
+  "total_fees_paid_eur": 36.300000000000054,
   "last_digest_date": "2026-12-10",
   "last_hold_email_ts": 1796865370.5607033,
   "cb_date": "2026-12-10",
