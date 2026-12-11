@@ -1,35 +1,21 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 246.0956776125797,
+  "current_cash_eur": 329.4557645389297,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-12-10T09:16:08.559203+00:00",
       "entry_price": 1341.06,
-      "current_price": 1346.69,
+      "current_price": 1335.82,
       "peak_price": 1367.93,
-      "trough_price": 1340.33,
+      "trough_price": 1335.82,
       "value_eur": 94.81,
       "initial_value_eur": 94.81,
       "fee_paid": 0.09,
       "tp1_done": false,
       "invalidation": 1280.71,
       "entry_reasoning": "1d macro is UP, 15m shows oversold conditions with price at the lower Bollinger Band and RSI 26; 5m candles display a bullish reversal (higher lows from 1338.80 to 1341) with increasing volume, confirming a pull\u2011back entry."
-    },
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-10T21:01:44.346782+00:00",
-      "entry_price": 54.759,
-      "current_price": 53.849,
-      "peak_price": 54.796,
-      "trough_price": 53.766,
-      "value_eur": 85.57,
-      "initial_value_eur": 85.57,
-      "fee_paid": 0.09,
-      "tp1_done": false,
-      "invalidation": 52.02,
-      "entry_reasoning": "1d macro is UP with price near 30d range low (weak but oversold context); 5m shows a clear bullish divergence and reversal structure where price found support at 54.62 while volume spiked significantly (563.59 to 339.58) to push price back up to 54.76, confirming a bottoming pattern on the micro timeframe."
     }
   ],
   "closed_trades": [
@@ -2495,20 +2481,37 @@
       "mfe_pct": 0.37,
       "mae_pct": -2.37,
       "reasoning": "The entry thesis is invalidated as the 5m chart shows a clear lower low (43800.00) compared to the entry zone low (approx 44100-44200) alongside a lower high, confirming a structural breakdown below the lower Bollinger Band rather than the anticipated bounce, despite 15m RSI being oversold."
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-10T21:01:44.346782+00:00",
+      "exit_time": "2026-12-11T03:01:34.811159+00:00",
+      "entry_price": 54.759,
+      "exit_price": 53.396,
+      "pnl_eur": -2.13,
+      "pnl_pct": -2.49,
+      "fee_paid": 0.17,
+      "net_pnl_eur": -2.3,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 0.07,
+      "mae_pct": -2.49,
+      "reasoning": "The entry thesis for SOL-EUR is invalidated by structural breakdown: the 5m candle at 03:00 broke below the cited support level of 54.62 and the entry price, closing at 53.40 with heavy volume, confirming the 'thesis broken, exit on structural weakness' warning."
     }
   ],
   "total_trades": 166,
-  "win_rate": 39.02439024390244,
-  "total_pnl_eur": -73.34000000000003,
-  "total_pnl_percent": -14.67,
-  "total_fees_paid_eur": 36.60000000000006,
+  "win_rate": 38.78787878787879,
+  "total_pnl_eur": -75.64000000000003,
+  "total_pnl_percent": -15.22,
+  "total_fees_paid_eur": 36.68000000000006,
   "last_digest_date": "2026-12-11",
   "last_hold_email_ts": 1796956292.055154,
   "cb_date": "2026-12-11",
   "cb_day_start_value": 425.4015583536626,
   "last_failure_email_ts": 1796920285.1508129,
   "cooldowns": {
-    "SOL-EUR": "2026-12-10T05:46:07.484427+00:00",
+    "SOL-EUR": "2026-12-11T07:01:34.811198+00:00",
     "ETH-EUR": "2026-12-09T23:15:59.865742+00:00",
     "BTC-EUR": "2026-12-10T13:01:31.869886+00:00"
   }
