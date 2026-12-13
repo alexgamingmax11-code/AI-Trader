@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 329.9063484836005,
+  "current_cash_eur": 208.23634848360047,
   "positions": [
     {
       "symbol": "ETH-EUR",
       "entry_time": "2026-12-12T23:16:00.506021+00:00",
       "entry_price": 1348.3,
-      "current_price": 1370.73,
+      "current_price": 1365.73,
       "peak_price": 1384.69,
       "trough_price": 1348.3,
       "value_eur": 94.29,
@@ -16,6 +16,20 @@
       "tp1_done": false,
       "invalidation": 1287.63,
       "entry_reasoning": "5m candle at 23:15 closed at the high after touching the lower Bollinger band (BB%b\u2248-0.01) showing a bounce; 15m frame is oversold with RSI 34.4 and price near lower band, aligning with the daily neutral/weak\u2011up macro context for a potential reversal."
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-13T10:46:04.431628+00:00",
+      "entry_price": 44214.95,
+      "current_price": 44214.95,
+      "peak_price": 44214.95,
+      "trough_price": 44214.95,
+      "value_eur": 121.55,
+      "initial_value_eur": 121.55,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 42667.43,
+      "entry_reasoning": "15m shows oversold RSI 19.1 and price near lower BB (%b -0.03); 5m candle at 10:30 hit the lower band and the next candle (10:35) closed higher with rising volume, confirming a BB bounce in line with the daily weak\u2011up macro trend."
     }
   ],
   "closed_trades": [
@@ -2534,11 +2548,11 @@
       "reasoning": "[OVERLAY] STALL EXIT: 39h old at +0.2% \u2014 thesis dead, freeing capital"
     }
   ],
-  "total_trades": 168,
+  "total_trades": 169,
   "win_rate": 38.32335329341318,
   "total_pnl_eur": -75.71000000000004,
   "total_pnl_percent": -15.14,
-  "total_fees_paid_eur": 37.02000000000006,
+  "total_fees_paid_eur": 37.14000000000006,
   "last_digest_date": "2026-12-13",
   "last_hold_email_ts": 1797156964.3951073,
   "cb_date": "2026-12-13",
