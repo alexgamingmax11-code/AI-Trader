@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 302.7951022475996,
-  "positions": [
-    {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-13T10:46:04.431628+00:00",
-      "entry_price": 44214.95,
-      "current_price": 44037.37,
-      "peak_price": 44583.7,
-      "trough_price": 43733.96,
-      "value_eur": 121.55,
-      "initial_value_eur": 121.55,
-      "fee_paid": 0.12,
-      "tp1_done": false,
-      "invalidation": 42667.43,
-      "entry_reasoning": "15m shows oversold RSI 19.1 and price near lower BB (%b -0.03); 5m candle at 10:30 hit the lower band and the next candle (10:35) closed higher with rising volume, confirming a BB bounce in line with the daily weak\u2011up macro trend."
-    }
-  ],
+  "current_cash_eur": 423.80067330444797,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2549,13 +2534,30 @@
       "mfe_pct": 2.7,
       "mae_pct": 0.0,
       "reasoning": "[OVERLAY] STALL EXIT: 27h old at +0.4% \u2014 thesis dead, freeing capital"
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-13T10:46:04.431628+00:00",
+      "exit_time": "2026-12-14T06:46:06.834587+00:00",
+      "entry_price": 44214.95,
+      "exit_price": 44060.56,
+      "pnl_eur": -0.42,
+      "pnl_pct": -0.35,
+      "fee_paid": 0.24,
+      "net_pnl_eur": -0.66,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 0.83,
+      "mae_pct": -1.09,
+      "reasoning": "[OVERLAY] STALL EXIT: 20h old at -0.3% \u2014 thesis dead, freeing capital"
     }
   ],
   "total_trades": 169,
-  "win_rate": 38.69047619047619,
-  "total_pnl_eur": -75.53000000000003,
-  "total_pnl_percent": -15.39,
-  "total_fees_paid_eur": 37.23000000000006,
+  "win_rate": 38.46153846153847,
+  "total_pnl_eur": -76.19000000000003,
+  "total_pnl_percent": -15.24,
+  "total_fees_paid_eur": 37.35000000000006,
   "last_digest_date": "2026-12-14",
   "last_hold_email_ts": 1797228095.5915234,
   "cb_date": "2026-12-14",
@@ -2564,6 +2566,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-13T03:15:56.308448+00:00",
     "ETH-EUR": "2026-12-14T06:01:31.981251+00:00",
-    "BTC-EUR": "2026-12-10T13:01:31.869886+00:00"
+    "BTC-EUR": "2026-12-14T10:46:06.834617+00:00"
   }
 }
