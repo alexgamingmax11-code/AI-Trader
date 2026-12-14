@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 421.61666841084025,
-  "positions": [],
+  "current_cash_eur": 337.21666841084027,
+  "positions": [
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-14T17:46:06.613901+00:00",
+      "entry_price": 52.999,
+      "current_price": 52.999,
+      "peak_price": 52.999,
+      "trough_price": 52.999,
+      "value_eur": 84.32,
+      "initial_value_eur": 84.32,
+      "fee_paid": 0.08,
+      "tp1_done": false,
+      "invalidation": 50.35,
+      "entry_reasoning": "Daily macro shows SOL oversold (RSI 26.6) and 15m BB%b is in the lower band zone; the 5m candle at 17:35 broke higher with a strong volume spike, indicating a bounce from the lower band and a bullish reversal."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2570,11 +2585,11 @@
       "reasoning": "The entry thesis relied on a 15m uptrend (medium +0.70%) and a 5m bullish reversal, but the medium-term 15m trend has flipped to flat/down (-0.40%) and price is stuck at the lower Bollinger Band (0.18), confirming the structural breakdown annotated as invalid; exiting before the -4.5% hard stop triggers."
     }
   ],
-  "total_trades": 170,
+  "total_trades": 171,
   "win_rate": 38.23529411764706,
   "total_pnl_eur": -78.37000000000003,
   "total_pnl_percent": -15.68,
-  "total_fees_paid_eur": 37.530000000000065,
+  "total_fees_paid_eur": 37.61000000000006,
   "last_digest_date": "2026-12-14",
   "last_hold_email_ts": 1797268638.2285955,
   "cb_date": "2026-12-14",
