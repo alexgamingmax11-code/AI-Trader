@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 416.5104864502807,
-  "positions": [],
+  "current_cash_eur": 297.3904864502807,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-15T14:46:08.223497+00:00",
+      "entry_price": 41911.43,
+      "current_price": 41911.43,
+      "peak_price": 41911.43,
+      "trough_price": 41911.43,
+      "value_eur": 119.0,
+      "initial_value_eur": 119.0,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 40444.53,
+      "entry_reasoning": "15m shows price at BB lower zone (BB%b=0.12) with a bounce on the 14:40 candle and rising volume; 5m candles confirm a rebound from the lower band and daily macro is oversold (RSI 26.3) indicating a potential bottom rebound aligned with the daily extreme."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2604,11 +2619,11 @@
       "reasoning": "The ETH 5m candles have made lower lows (e.g., 1277\u21921265) breaking the bullish reversal thesis; the 15m oversold condition remains but the entry premise of a 5m price rise is invalidated, so exit the position."
     }
   ],
-  "total_trades": 172,
+  "total_trades": 173,
   "win_rate": 37.7906976744186,
   "total_pnl_eur": -83.47000000000003,
   "total_pnl_percent": -16.7,
-  "total_fees_paid_eur": 37.87000000000007,
+  "total_fees_paid_eur": 37.990000000000066,
   "last_digest_date": "2026-12-15",
   "last_hold_email_ts": 1797345086.0636685,
   "cb_date": "2026-12-15",
