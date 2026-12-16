@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 297.3904864502807,
-  "positions": [
-    {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-15T14:46:08.223497+00:00",
-      "entry_price": 41911.43,
-      "current_price": 41244.67,
-      "peak_price": 42380.38,
-      "trough_price": 41100.0,
-      "value_eur": 119.0,
-      "initial_value_eur": 119.0,
-      "fee_paid": 0.12,
-      "tp1_done": false,
-      "invalidation": 40444.53,
-      "entry_reasoning": "15m shows price at BB lower zone (BB%b=0.12) with a bounce on the 14:40 candle and rising volume; 5m candles confirm a rebound from the lower band and daily macro is oversold (RSI 26.3) indicating a potential bottom rebound aligned with the daily extreme."
-    }
-  ],
+  "current_cash_eur": 413.46475469643696,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2617,13 +2602,30 @@
       "mfe_pct": 0.0,
       "mae_pct": -2.35,
       "reasoning": "The ETH 5m candles have made lower lows (e.g., 1277\u21921265) breaking the bullish reversal thesis; the 15m oversold condition remains but the entry premise of a 5m price rise is invalidated, so exit the position."
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-15T14:46:08.223497+00:00",
+      "exit_time": "2026-12-16T07:15:58.141310+00:00",
+      "entry_price": 41911.43,
+      "exit_price": 40923.26,
+      "pnl_eur": -2.81,
+      "pnl_pct": -2.36,
+      "fee_paid": 0.24,
+      "net_pnl_eur": -3.05,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.12,
+      "mae_pct": -2.36,
+      "reasoning": "The 5m structure now shows lower lows (e.g., 7:05 low 40885) and no sustained rebound or rising volume, breaking the entry thesis that required a 5m bounce from the lower Bollinger band; thus the thesis is invalidated."
     }
   ],
   "total_trades": 173,
-  "win_rate": 37.7906976744186,
-  "total_pnl_eur": -83.47000000000003,
-  "total_pnl_percent": -16.7,
-  "total_fees_paid_eur": 37.990000000000066,
+  "win_rate": 37.57225433526011,
+  "total_pnl_eur": -86.52000000000002,
+  "total_pnl_percent": -17.31,
+  "total_fees_paid_eur": 38.11000000000006,
   "last_digest_date": "2026-12-16",
   "last_hold_email_ts": 1797404509.4871783,
   "cb_date": "2026-12-16",
@@ -2632,6 +2634,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-15T02:45:59.129896+00:00",
     "ETH-EUR": "2026-12-15T10:46:01.854838+00:00",
-    "BTC-EUR": "2026-12-14T10:46:06.834617+00:00"
+    "BTC-EUR": "2026-12-16T11:15:58.141361+00:00"
   }
 }
