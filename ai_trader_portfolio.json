@@ -1,21 +1,27 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 329.02173481632406,
+  "current_cash_eur": 371.6343623791265,
   "positions": [
     {
       "symbol": "SOL-EUR",
       "entry_time": "2026-12-16T18:01:46.259783+00:00",
       "entry_price": 49.799,
-      "current_price": 51.065,
-      "peak_price": 51.199,
+      "current_price": 51.63,
+      "peak_price": 51.63,
       "trough_price": 49.665,
-      "value_eur": 82.28,
+      "value_eur": 41.14,
       "initial_value_eur": 82.28,
-      "fee_paid": 0.08,
-      "tp1_done": false,
+      "fee_paid": 0.04,
+      "tp1_done": true,
       "invalidation": 47.31,
-      "entry_reasoning": "1d trend is DOWN but price is near the daily low (+1.9%) and 15m shows OVERSOLD with BB%b in lower band zone; 5m candles hit a low at 49.73 and the next candle recovered to 49.80, indicating a BB bounce entry."
+      "entry_reasoning": "1d trend is DOWN but price is near the daily low (+1.9%) and 15m shows OVERSOLD with BB%b in lower band zone; 5m candles hit a low at 49.73 and the next candle recovered to 49.80, indicating a BB bounce entry.",
+      "tp1_price": 51.63,
+      "tp1_time": "2026-12-17T01:45:59.004404+00:00",
+      "tp1_pnl_eur": 1.51,
+      "tp1_fee_eur": 0.08,
+      "tp1_net_pnl_eur": 1.43,
+      "tp1_sold_value_eur": 41.14
     }
   ],
   "closed_trades": [
@@ -2655,9 +2661,9 @@
   ],
   "total_trades": 175,
   "win_rate": 37.35632183908046,
-  "total_pnl_eur": -88.60000000000002,
-  "total_pnl_percent": -17.72,
-  "total_fees_paid_eur": 38.37000000000007,
+  "total_pnl_eur": -87.17000000000002,
+  "total_pnl_percent": -17.14,
+  "total_fees_paid_eur": 38.41000000000007,
   "last_digest_date": "2026-12-17",
   "last_hold_email_ts": 1797468378.2689366,
   "cb_date": "2026-12-17",
