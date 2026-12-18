@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 415.54565216406195,
-  "positions": [],
+  "current_cash_eur": 332.35565216406195,
+  "positions": [
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-18T04:01:43.579772+00:00",
+      "entry_price": 51.697,
+      "current_price": 51.697,
+      "peak_price": 51.697,
+      "trough_price": 51.697,
+      "value_eur": 83.11,
+      "initial_value_eur": 83.11,
+      "fee_paid": 0.08,
+      "tp1_done": false,
+      "invalidation": 49.11,
+      "entry_reasoning": "1d macro is DOWN but price is near the daily low (\u22485% above range low), a clear daily-range extreme; 15m shows OVERSOLD and BB%b in lower half; 5m candles display a bullish reversal (higher highs at 03:45\u201103:50) with rising volume, supporting a pull\u2011back entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2655,11 +2670,11 @@
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 54.53"
     }
   ],
-  "total_trades": 175,
+  "total_trades": 176,
   "win_rate": 37.714285714285715,
   "total_pnl_eur": -84.44000000000001,
   "total_pnl_percent": -16.89,
-  "total_fees_paid_eur": 38.45000000000007,
+  "total_fees_paid_eur": 38.530000000000065,
   "last_digest_date": "2026-12-18",
   "last_hold_email_ts": 1797565567.5855026,
   "cb_date": "2026-12-18",
