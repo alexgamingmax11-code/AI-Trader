@@ -7,7 +7,7 @@
       "symbol": "SOL-EUR",
       "entry_time": "2026-12-18T04:01:43.579772+00:00",
       "entry_price": 51.697,
-      "current_price": 51.275,
+      "current_price": 51.25,
       "peak_price": 51.952,
       "trough_price": 51.202,
       "value_eur": 83.11,
@@ -2679,7 +2679,7 @@
   "last_hold_email_ts": 1797602503.4589756,
   "cb_date": "2026-12-18",
   "cb_day_start_value": 415.54565216406195,
-  "last_failure_email_ts": 1797548508.847404,
+  "last_failure_email_ts": 1797603366.8650188,
   "cooldowns": {
     "SOL-EUR": "2026-12-18T02:31:20.220057+00:00",
     "ETH-EUR": "2026-12-16T18:31:33.119523+00:00",
