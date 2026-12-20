@@ -7,7 +7,7 @@
       "symbol": "BTC-EUR",
       "entry_time": "2026-12-20T03:16:05.608769+00:00",
       "entry_price": 43439.11,
-      "current_price": 43490.91,
+      "current_price": 43458.1,
       "peak_price": 43757.8,
       "trough_price": 43430.57,
       "value_eur": 119.96,
@@ -2696,7 +2696,7 @@
   "last_hold_email_ts": 1797759083.1378686,
   "cb_date": "2026-12-20",
   "cb_day_start_value": 420.6225179396389,
-  "last_failure_email_ts": 1797758169.023772,
+  "last_failure_email_ts": 1797764504.5607228,
   "cooldowns": {
     "SOL-EUR": "2026-12-20T07:16:01.625549+00:00",
     "ETH-EUR": "2026-12-16T18:31:33.119523+00:00",
