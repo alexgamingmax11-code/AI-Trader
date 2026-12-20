@@ -1,21 +1,21 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 299.78157958731674,
+  "current_cash_eur": 335.24156093361967,
   "positions": [
     {
-      "symbol": "BTC-EUR",
-      "entry_time": "2026-12-20T03:16:05.608769+00:00",
-      "entry_price": 43439.11,
-      "current_price": 43166.42,
-      "peak_price": 44290.43,
-      "trough_price": 43166.42,
-      "value_eur": 119.96,
-      "initial_value_eur": 119.96,
-      "fee_paid": 0.12,
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-20T23:16:12.742187+00:00",
+      "entry_price": 55.48,
+      "current_price": 55.48,
+      "peak_price": 55.48,
+      "trough_price": 55.48,
+      "value_eur": 83.83,
+      "initial_value_eur": 83.83,
+      "fee_paid": 0.08,
       "tp1_done": false,
-      "invalidation": 41918.74,
-      "entry_reasoning": "15m shows OVERSOLD with BB% b near lower band; 5m candles displayed a bounce (03:05 low \u2192 03:10 higher close) and price now sits near the 30\u2011day low extreme on the daily chart, aligning with the macro trend for a low\u2011range entry."
+      "invalidation": 52.71,
+      "entry_reasoning": "1d macro is UP, 15m shows OVERSOLD RSI (30.4) and BB%b near lower band (0.21); 5m candles display a clear bounce from the lower band with strong volume spikes (e.g., 146 and 239) confirming bullish reversal \u2013 a concrete entry setup."
     }
   ],
   "closed_trades": [
@@ -2685,13 +2685,30 @@
       "mfe_pct": 9.71,
       "mae_pct": -0.96,
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 56.72"
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-20T03:16:05.608769+00:00",
+      "exit_time": "2026-12-20T23:16:08.933472+00:00",
+      "entry_price": 43439.11,
+      "exit_price": 43268.91,
+      "pnl_eur": -0.47,
+      "pnl_pct": -0.39,
+      "fee_paid": 0.24,
+      "net_pnl_eur": -0.71,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.96,
+      "mae_pct": -0.63,
+      "reasoning": "[OVERLAY] STALL EXIT: 20h old at -0.4% \u2014 thesis dead, freeing capital"
     }
   ],
-  "total_trades": 177,
-  "win_rate": 38.06818181818182,
-  "total_pnl_eur": -80.12000000000002,
-  "total_pnl_percent": -16.03,
-  "total_fees_paid_eur": 38.73000000000006,
+  "total_trades": 178,
+  "win_rate": 37.85310734463277,
+  "total_pnl_eur": -80.83000000000001,
+  "total_pnl_percent": -16.17,
+  "total_fees_paid_eur": 38.93000000000006,
   "last_digest_date": "2026-12-20",
   "last_hold_email_ts": 1797804966.9538126,
   "cb_date": "2026-12-20",
@@ -2700,6 +2717,6 @@
   "cooldowns": {
     "SOL-EUR": "2026-12-20T07:16:01.625549+00:00",
     "ETH-EUR": "2026-12-16T18:31:33.119523+00:00",
-    "BTC-EUR": "2026-12-16T11:15:58.141361+00:00"
+    "BTC-EUR": "2026-12-21T03:16:08.933505+00:00"
   }
 }
