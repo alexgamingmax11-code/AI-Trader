@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 415.0675057324513,
-  "positions": [],
+  "current_cash_eur": 331.9775057324513,
+  "positions": [
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-22T02:31:32.380331+00:00",
+      "entry_price": 54.025,
+      "current_price": 54.025,
+      "peak_price": 54.025,
+      "trough_price": 54.025,
+      "value_eur": 83.01,
+      "initial_value_eur": 83.01,
+      "fee_paid": 0.08,
+      "tp1_done": false,
+      "invalidation": 51.32,
+      "entry_reasoning": "5m candles show bullish structure with higher highs and higher lows and a volume spike at 02:20, while the 1d macro is in an UP short\u2011term trend and 15m is neutral; price is near the Bollinger middle, indicating a pull\u2011back\u2011to\u2011continuation entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2723,11 +2738,11 @@
       "reasoning": "The entry thesis cited a daily up\u2011trend, but the 1d context shows 21d down\u2011trend and 15m regime is still oversold yet trending down; the 5m candles no longer exhibit a bullish higher\u2011low reversal on increasing volume, breaking the thesis structure. Thus an early invalidation exit is warranted."
     }
   ],
-  "total_trades": 179,
+  "total_trades": 180,
   "win_rate": 37.43016759776536,
   "total_pnl_eur": -84.91000000000003,
   "total_pnl_percent": -16.99,
-  "total_fees_paid_eur": 39.19000000000006,
+  "total_fees_paid_eur": 39.27000000000006,
   "last_digest_date": "2026-12-22",
   "last_hold_email_ts": 1797903113.584352,
   "cb_date": "2026-12-22",
