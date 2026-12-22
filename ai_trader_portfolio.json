@@ -1,29 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 374.750844742169,
-  "positions": [
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-22T02:31:32.380331+00:00",
-      "entry_price": 54.025,
-      "current_price": 56.684,
-      "peak_price": 57.633,
-      "trough_price": 52.964,
-      "value_eur": 41.51,
-      "initial_value_eur": 83.01,
-      "fee_paid": 0.04,
-      "tp1_done": true,
-      "invalidation": 51.32,
-      "entry_reasoning": "5m candles show bullish structure with higher highs and higher lows and a volume spike at 02:20, while the 1d macro is in an UP short\u2011term trend and 15m is neutral; price is near the Bollinger middle, indicating a pull\u2011back\u2011to\u2011continuation entry.",
-      "tp1_price": 55.728,
-      "tp1_time": "2026-12-22T20:59:04.243615+00:00",
-      "tp1_pnl_eur": 1.31,
-      "tp1_fee_eur": 0.08,
-      "tp1_net_pnl_eur": 1.23,
-      "tp1_sold_value_eur": 41.51
-    }
-  ],
+  "current_cash_eur": 418.07794182685205,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2742,20 +2721,37 @@
       "mfe_pct": 0.05,
       "mae_pct": -2.01,
       "reasoning": "The entry thesis cited a daily up\u2011trend, but the 1d context shows 21d down\u2011trend and 15m regime is still oversold yet trending down; the 5m candles no longer exhibit a bullish higher\u2011low reversal on increasing volume, breaking the thesis structure. Thus an early invalidation exit is warranted."
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-22T02:31:32.380331+00:00",
+      "exit_time": "2026-12-22T23:46:10.677965+00:00",
+      "entry_price": 54.025,
+      "exit_price": 56.442,
+      "pnl_eur": 3.17,
+      "pnl_pct": 3.82,
+      "fee_paid": 0.16,
+      "net_pnl_eur": 3.01,
+      "tp1_done": true,
+      "tp1_price": 55.728,
+      "tp1_net_pnl_eur": 1.23,
+      "mfe_pct": 6.68,
+      "mae_pct": -1.96,
+      "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 57.63"
     }
   ],
   "total_trades": 180,
-  "win_rate": 37.43016759776536,
-  "total_pnl_eur": -83.68000000000002,
-  "total_pnl_percent": -16.49,
-  "total_fees_paid_eur": 39.31000000000006,
+  "win_rate": 37.77777777777778,
+  "total_pnl_eur": -81.90000000000002,
+  "total_pnl_percent": -16.38,
+  "total_fees_paid_eur": 39.35000000000006,
   "last_digest_date": "2026-12-22",
   "last_hold_email_ts": 1797981370.3567991,
   "cb_date": "2026-12-22",
   "cb_day_start_value": 415.0675057324513,
   "last_failure_email_ts": 1797966105.7600188,
   "cooldowns": {
-    "SOL-EUR": "2026-12-21T13:01:44.479734+00:00",
+    "SOL-EUR": "2026-12-23T03:46:10.677994+00:00",
     "ETH-EUR": "2026-12-22T00:31:31.782614+00:00",
     "BTC-EUR": "2026-12-21T03:16:08.933505+00:00"
   }
