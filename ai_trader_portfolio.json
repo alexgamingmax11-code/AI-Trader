@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 415.95076881170746,
-  "positions": [],
+  "current_cash_eur": 332.6807688117075,
+  "positions": [
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-23T07:01:53.911623+00:00",
+      "entry_price": 54.956,
+      "current_price": 54.956,
+      "peak_price": 54.956,
+      "trough_price": 54.956,
+      "value_eur": 83.19,
+      "initial_value_eur": 83.19,
+      "fee_paid": 0.08,
+      "tp1_done": false,
+      "invalidation": 52.21,
+      "entry_reasoning": "SOL shows the strongest bullish alignment with a 15m medium-term uptrend (+0.83%) and price approaching the upper Bollinger Band (BB%b 0.84), confirmed by a significant volume spike (189.37) on the 06:50 5m candle indicating momentum continuation. The daily RSI at 43.9 and 7d positive trend support a long entry, whereas BTC and ETH show weaker momentum or neutral RSI readings."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2757,11 +2772,11 @@
       "reasoning": "The ETH entry thesis claimed 15m up trend and a pull\u2011back to 5m BB middle. In reality the 15m summary shows an oversold, down\u2011trend (RSI 9.8, medium -3.68% down) and the 5m candles display a consolidation and new low at 1408, not a bullish structure. The 1d macro is neutral\u2011slight down (RSI 52.2, 21d -5.56%). Thus the core premise (15m up trend + pull\u2011back continuation) is structurally broken, warranting an early invalidation exit."
     }
   ],
-  "total_trades": 181,
+  "total_trades": 182,
   "win_rate": 37.569060773480665,
   "total_pnl_eur": -84.03000000000002,
   "total_pnl_percent": -16.81,
-  "total_fees_paid_eur": 39.530000000000065,
+  "total_fees_paid_eur": 39.61000000000006,
   "last_digest_date": "2026-12-23",
   "last_hold_email_ts": 1798005708.9049106,
   "cb_date": "2026-12-23",
