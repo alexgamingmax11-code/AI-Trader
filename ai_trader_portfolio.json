@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 418.07794182685205,
-  "positions": [],
+  "current_cash_eur": 325.07794182685205,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-23T00:16:05.697696+00:00",
+      "entry_price": 1438.14,
+      "current_price": 1438.14,
+      "peak_price": 1438.14,
+      "trough_price": 1438.14,
+      "value_eur": 92.91,
+      "initial_value_eur": 92.91,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 1373.42,
+      "entry_reasoning": "1d shows an up bias (RSI 61.5, 7d +12.9%), 15m also up (RSI 58.3, medium +1.47%). After a sharp 5m dip to 1436.74 the price recovered to the 5m BB middle (~%b 0.56) at 1438.14, indicating a pull\u2011back\u2011to\u2011mid\u2011band continuation entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2740,11 +2755,11 @@
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 57.63"
     }
   ],
-  "total_trades": 180,
+  "total_trades": 181,
   "win_rate": 37.77777777777778,
   "total_pnl_eur": -81.90000000000002,
   "total_pnl_percent": -16.38,
-  "total_fees_paid_eur": 39.35000000000006,
+  "total_fees_paid_eur": 39.44000000000006,
   "last_digest_date": "2026-12-23",
   "last_hold_email_ts": 1797981370.3567991,
   "cb_date": "2026-12-23",
