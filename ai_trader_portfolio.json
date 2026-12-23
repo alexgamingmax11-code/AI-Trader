@@ -2745,10 +2745,10 @@
   "total_pnl_eur": -81.90000000000002,
   "total_pnl_percent": -16.38,
   "total_fees_paid_eur": 39.35000000000006,
-  "last_digest_date": "2026-12-22",
+  "last_digest_date": "2026-12-23",
   "last_hold_email_ts": 1797981370.3567991,
-  "cb_date": "2026-12-22",
-  "cb_day_start_value": 415.0675057324513,
+  "cb_date": "2026-12-23",
+  "cb_day_start_value": 418.07794182685205,
   "last_failure_email_ts": 1797966105.7600188,
   "cooldowns": {
     "SOL-EUR": "2026-12-23T03:46:10.677994+00:00",
