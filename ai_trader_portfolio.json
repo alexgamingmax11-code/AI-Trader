@@ -1,13 +1,13 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 377.39344755097216,
+  "current_cash_eur": 257.3034475509721,
   "positions": [
     {
       "symbol": "SOL-EUR",
       "entry_time": "2026-12-24T14:46:06.848868+00:00",
       "entry_price": 56.516,
-      "current_price": 57.403,
+      "current_price": 57.417,
       "peak_price": 58.569,
       "trough_price": 55.737,
       "value_eur": 41.85,
@@ -22,6 +22,20 @@
       "tp1_fee_eur": 0.08,
       "tp1_net_pnl_eur": 1.28,
       "tp1_sold_value_eur": 41.85
+    },
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-25T13:46:08.129441+00:00",
+      "entry_price": 46400.0,
+      "current_price": 46400.0,
+      "peak_price": 46400.0,
+      "trough_price": 46400.0,
+      "value_eur": 119.97,
+      "initial_value_eur": 119.97,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 44776.0,
+      "entry_reasoning": "1d macro is UP, 15m shows OVERSOLD RSI (23.6) and BB%b\u22480 (price at lower Bollinger band); 5m candles have formed higher lows and the last 5m candle reversed upward, confirming a bullish bounce entry."
     }
   ],
   "closed_trades": [
@@ -2812,11 +2826,11 @@
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 1482.55"
     }
   ],
-  "total_trades": 184,
+  "total_trades": 185,
   "win_rate": 38.25136612021858,
   "total_pnl_eur": -80.70000000000002,
   "total_pnl_percent": -15.88,
-  "total_fees_paid_eur": 40.00000000000006,
+  "total_fees_paid_eur": 40.120000000000054,
   "last_digest_date": "2026-12-25",
   "last_hold_email_ts": 1798202986.0356922,
   "cb_date": "2026-12-25",
