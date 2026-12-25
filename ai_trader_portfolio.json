@@ -1,21 +1,27 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 334.22167123983905,
+  "current_cash_eur": 377.39344755097216,
   "positions": [
     {
       "symbol": "SOL-EUR",
       "entry_time": "2026-12-24T14:46:06.848868+00:00",
       "entry_price": 56.516,
-      "current_price": 58.01,
-      "peak_price": 58.2,
+      "current_price": 58.355,
+      "peak_price": 58.355,
       "trough_price": 55.737,
-      "value_eur": 83.7,
+      "value_eur": 41.85,
       "initial_value_eur": 83.7,
-      "fee_paid": 0.08,
-      "tp1_done": false,
+      "fee_paid": 0.04,
+      "tp1_done": true,
       "invalidation": 53.69,
-      "entry_reasoning": "5m candles show a clear bullish reversal after the 14:30 low (56.20) with higher lows and price recovering to 56.52, while the 1d macro is UP and 15m is neutral, confirming a pull\u2011back entry."
+      "entry_reasoning": "5m candles show a clear bullish reversal after the 14:30 low (56.20) with higher lows and price recovering to 56.52, while the 1d macro is UP and 15m is neutral, confirming a pull\u2011back entry.",
+      "tp1_price": 58.355,
+      "tp1_time": "2026-12-25T10:31:30.856879+00:00",
+      "tp1_pnl_eur": 1.36,
+      "tp1_fee_eur": 0.08,
+      "tp1_net_pnl_eur": 1.28,
+      "tp1_sold_value_eur": 41.85
     }
   ],
   "closed_trades": [
@@ -2808,9 +2814,9 @@
   ],
   "total_trades": 184,
   "win_rate": 38.25136612021858,
-  "total_pnl_eur": -81.98000000000002,
-  "total_pnl_percent": -16.42,
-  "total_fees_paid_eur": 39.96000000000006,
+  "total_pnl_eur": -80.70000000000002,
+  "total_pnl_percent": -15.88,
+  "total_fees_paid_eur": 40.00000000000006,
   "last_digest_date": "2026-12-25",
   "last_hold_email_ts": 1798193786.70796,
   "cb_date": "2026-12-25",
