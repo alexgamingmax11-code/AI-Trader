@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 416.37313920716906,
-  "positions": [],
+  "current_cash_eur": 297.2931392071691,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-28T04:16:12.032644+00:00",
+      "entry_price": 45305.78,
+      "current_price": 45305.78,
+      "peak_price": 45305.78,
+      "trough_price": 45305.78,
+      "value_eur": 118.96,
+      "initial_value_eur": 118.96,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 43720.08,
+      "entry_reasoning": "1d macro is UP; 15m shows OVERSOLD with BB% b near lower band (0.14); 5m price hit a low near the lower band at 04:05 (45300) and the next candle rebounded to 45345, confirming a BB bounce entry."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2859,11 +2874,11 @@
       "reasoning": "The SOL daily macro now shows a 7\u2011day downtrend (-1.69%) contrary to the entry's uptrend premise, and 5\u2011minute candles are forming lower lows/lower highs (55.64\u219255.40) breaking the pullback structure, so the entry thesis is invalidated."
     }
   ],
-  "total_trades": 187,
+  "total_trades": 188,
   "win_rate": 38.50267379679144,
   "total_pnl_eur": -83.61000000000001,
   "total_pnl_percent": -16.73,
-  "total_fees_paid_eur": 40.620000000000054,
+  "total_fees_paid_eur": 40.74000000000005,
   "last_digest_date": "2026-12-28",
   "last_hold_email_ts": 1798427768.6808383,
   "cb_date": "2026-12-28",
