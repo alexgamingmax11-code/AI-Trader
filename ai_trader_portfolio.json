@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 324.1584519641727,
-  "positions": [
-    {
-      "symbol": "ETH-EUR",
-      "entry_time": "2026-12-29T09:46:09.905549+00:00",
-      "entry_price": 1459.62,
-      "current_price": 1473.26,
-      "peak_price": 1496.33,
-      "trough_price": 1435.97,
-      "value_eur": 92.64,
-      "initial_value_eur": 92.64,
-      "fee_paid": 0.09,
-      "tp1_done": false,
-      "invalidation": 1393.94,
-      "entry_reasoning": "15m is oversold (RSI 31.2) while daily trend is up; 5m candles show a clear bounce from the recent low (1457.95) to 1459.62 with rising volume at 9:40, indicating a bullish reversal entry."
-    }
-  ],
+  "current_cash_eur": 417.1133814663719,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2889,13 +2874,30 @@
       "mfe_pct": 1.86,
       "mae_pct": -1.36,
       "reasoning": "[OVERLAY] STALL EXIT: 28h old at +0.6% \u2014 thesis dead, freeing capital"
+    },
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2026-12-29T09:46:09.905549+00:00",
+      "exit_time": "2026-12-30T18:01:51.106838+00:00",
+      "entry_price": 1459.62,
+      "exit_price": 1466.0,
+      "pnl_eur": 0.4,
+      "pnl_pct": 0.43,
+      "fee_paid": 0.18,
+      "net_pnl_eur": 0.22,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 2.52,
+      "mae_pct": -1.62,
+      "reasoning": "[OVERLAY] STALL EXIT: 32h old at +0.4% \u2014 thesis dead, freeing capital"
     }
   ],
   "total_trades": 189,
-  "win_rate": 38.82978723404255,
-  "total_pnl_eur": -83.09000000000002,
-  "total_pnl_percent": -16.62,
-  "total_fees_paid_eur": 40.95000000000005,
+  "win_rate": 39.15343915343915,
+  "total_pnl_eur": -82.87000000000002,
+  "total_pnl_percent": -16.58,
+  "total_fees_paid_eur": 41.040000000000056,
   "last_digest_date": "2026-12-30",
   "last_hold_email_ts": 1798652772.2313666,
   "cb_date": "2026-12-30",
@@ -2903,7 +2905,7 @@
   "last_failure_email_ts": 1798629374.8172429,
   "cooldowns": {
     "SOL-EUR": "2026-12-28T06:46:06.762478+00:00",
-    "ETH-EUR": "2026-12-27T21:01:47.415160+00:00",
+    "ETH-EUR": "2026-12-30T22:01:51.106868+00:00",
     "BTC-EUR": "2026-12-29T11:46:31.186951+00:00"
   }
 }
