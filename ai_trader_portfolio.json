@@ -1,21 +1,27 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 297.8133814663719,
+  "current_cash_eur": 359.2386716030395,
   "positions": [
     {
       "symbol": "BTC-EUR",
       "entry_time": "2026-12-30T18:46:15.109893+00:00",
       "entry_price": 45650.9,
-      "current_price": 46955.21,
-      "peak_price": 46989.27,
+      "current_price": 47102.85,
+      "peak_price": 47102.85,
       "trough_price": 45470.59,
-      "value_eur": 119.18,
+      "value_eur": 59.59,
       "initial_value_eur": 119.18,
-      "fee_paid": 0.12,
-      "tp1_done": false,
+      "fee_paid": 0.06,
+      "tp1_done": true,
       "invalidation": 44053.12,
-      "entry_reasoning": "5m candles display a clean higher\u2011high/higher\u2011low bullish pattern while the 15m frame shows a weak\u2011neutral RSI (35.9) and BB%b at 0.19 near the lower band, indicating a bounce; the 1d macro remains in an uptrend (+4.77% 21\u2011day) so the trade aligns with the daily trend."
+      "entry_reasoning": "5m candles display a clean higher\u2011high/higher\u2011low bullish pattern while the 15m frame shows a weak\u2011neutral RSI (35.9) and BB%b at 0.19 near the lower band, indicating a bounce; the 1d macro remains in an uptrend (+4.77% 21\u2011day) so the trade aligns with the daily trend.",
+      "tp1_price": 47102.85,
+      "tp1_time": "2026-12-30T23:46:11.882509+00:00",
+      "tp1_pnl_eur": 1.9,
+      "tp1_fee_eur": 0.12,
+      "tp1_net_pnl_eur": 1.78,
+      "tp1_sold_value_eur": 59.59
     }
   ],
   "closed_trades": [
@@ -2910,9 +2916,9 @@
   ],
   "total_trades": 190,
   "win_rate": 39.15343915343915,
-  "total_pnl_eur": -82.87000000000002,
-  "total_pnl_percent": -16.58,
-  "total_fees_paid_eur": 41.16000000000005,
+  "total_pnl_eur": -81.09000000000002,
+  "total_pnl_percent": -15.86,
+  "total_fees_paid_eur": 41.220000000000056,
   "last_digest_date": "2026-12-30",
   "last_hold_email_ts": 1798671704.0431142,
   "cb_date": "2026-12-30",
