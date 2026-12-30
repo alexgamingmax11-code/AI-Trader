@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 417.1133814663719,
-  "positions": [],
+  "current_cash_eur": 297.8133814663719,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2026-12-30T18:46:15.109893+00:00",
+      "entry_price": 45650.9,
+      "current_price": 45650.9,
+      "peak_price": 45650.9,
+      "trough_price": 45650.9,
+      "value_eur": 119.18,
+      "initial_value_eur": 119.18,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 44053.12,
+      "entry_reasoning": "5m candles display a clean higher\u2011high/higher\u2011low bullish pattern while the 15m frame shows a weak\u2011neutral RSI (35.9) and BB%b at 0.19 near the lower band, indicating a bounce; the 1d macro remains in an uptrend (+4.77% 21\u2011day) so the trade aligns with the daily trend."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2893,11 +2908,11 @@
       "reasoning": "[OVERLAY] STALL EXIT: 32h old at +0.4% \u2014 thesis dead, freeing capital"
     }
   ],
-  "total_trades": 189,
+  "total_trades": 190,
   "win_rate": 39.15343915343915,
   "total_pnl_eur": -82.87000000000002,
   "total_pnl_percent": -16.58,
-  "total_fees_paid_eur": 41.040000000000056,
+  "total_fees_paid_eur": 41.16000000000005,
   "last_digest_date": "2026-12-30",
   "last_hold_email_ts": 1798652772.2313666,
   "cb_date": "2026-12-30",
