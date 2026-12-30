@@ -2902,7 +2902,7 @@
   "last_hold_email_ts": 1798652772.2313666,
   "cb_date": "2026-12-30",
   "cb_day_start_value": 415.9860542168138,
-  "last_failure_email_ts": 1798629374.8172429,
+  "last_failure_email_ts": 1798655494.0651653,
   "cooldowns": {
     "SOL-EUR": "2026-12-28T06:46:06.762478+00:00",
     "ETH-EUR": "2026-12-30T22:01:51.106868+00:00",
