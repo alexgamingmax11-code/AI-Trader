@@ -1,23 +1,8 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 336.8518710821297,
-  "positions": [
-    {
-      "symbol": "SOL-EUR",
-      "entry_time": "2026-12-31T15:46:04.179915+00:00",
-      "entry_price": 56.961,
-      "current_price": 57.503,
-      "peak_price": 57.973,
-      "trough_price": 55.997,
-      "value_eur": 84.23,
-      "initial_value_eur": 84.23,
-      "fee_paid": 0.08,
-      "tp1_done": false,
-      "invalidation": 54.11,
-      "entry_reasoning": "SOL is near the lower BB band on the 15m timeframe and the 5m chart shows a classic liquidity sweep (wick to 56.83) followed by a recovery hold above 56.94 with a significant volume spike (1139.84), indicating a reversal setup aligned with the 21d uptrend."
-    }
-  ],
+  "current_cash_eur": 421.4868948703357,
+  "positions": [],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2923,20 +2908,37 @@
       "mfe_pct": 6.36,
       "mae_pct": -0.39,
       "reasoning": "[OVERLAY] TRAILING STOP: -2.0% from post-TP1 peak 48555.91"
+    },
+    {
+      "symbol": "SOL-EUR",
+      "entry_time": "2026-12-31T15:46:04.179915+00:00",
+      "exit_time": "2027-01-01T14:46:00.731565+00:00",
+      "entry_price": 56.961,
+      "exit_price": 57.289,
+      "pnl_eur": 0.49,
+      "pnl_pct": 0.58,
+      "fee_paid": 0.16,
+      "net_pnl_eur": 0.33,
+      "tp1_done": false,
+      "tp1_price": null,
+      "tp1_net_pnl_eur": 0.0,
+      "mfe_pct": 1.78,
+      "mae_pct": -1.69,
+      "reasoning": "[OVERLAY] STALL EXIT: 23h old at +0.6% \u2014 thesis dead, freeing capital"
     }
   ],
   "total_trades": 191,
-  "win_rate": 39.473684210526315,
-  "total_pnl_eur": -78.82000000000002,
-  "total_pnl_percent": -15.77,
-  "total_fees_paid_eur": 41.360000000000056,
+  "win_rate": 39.79057591623037,
+  "total_pnl_eur": -78.49000000000002,
+  "total_pnl_percent": -15.7,
+  "total_fees_paid_eur": 41.440000000000055,
   "last_digest_date": "2027-01-01",
-  "last_hold_email_ts": 1798810288.4891202,
+  "last_hold_email_ts": 1798814766.0799806,
   "cb_date": "2027-01-01",
   "cb_day_start_value": 420.6530390742647,
   "last_failure_email_ts": 1798758105.2803643,
   "cooldowns": {
-    "SOL-EUR": "2026-12-28T06:46:06.762478+00:00",
+    "SOL-EUR": "2027-01-01T18:46:00.731593+00:00",
     "ETH-EUR": "2026-12-30T22:01:51.106868+00:00",
     "BTC-EUR": "2026-12-31T19:46:01.814722+00:00"
   }
