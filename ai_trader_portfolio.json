@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 421.4868948703357,
-  "positions": [],
+  "current_cash_eur": 300.94689487033565,
+  "positions": [
+    {
+      "symbol": "BTC-EUR",
+      "entry_time": "2027-01-01T15:01:38.117657+00:00",
+      "entry_price": 46478.09,
+      "current_price": 46478.09,
+      "peak_price": 46478.09,
+      "trough_price": 46478.09,
+      "value_eur": 120.42,
+      "initial_value_eur": 120.42,
+      "fee_paid": 0.12,
+      "tp1_done": false,
+      "invalidation": 44851.36,
+      "entry_reasoning": "BTC-EUR shows a clear BB bounce setup on the 15m timeframe (RSI 29.4 OVERSOLD, BB%b 0.04 LOWER band) aligned with the positive 1d macro trend (UP), where the 5m charts confirm a sharp decline to 46150 followed by a recovery to 46478 on increasing volume, indicating a valid pullback entry in an uptrend."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2927,11 +2942,11 @@
       "reasoning": "[OVERLAY] STALL EXIT: 23h old at +0.6% \u2014 thesis dead, freeing capital"
     }
   ],
-  "total_trades": 191,
+  "total_trades": 192,
   "win_rate": 39.79057591623037,
   "total_pnl_eur": -78.49000000000002,
   "total_pnl_percent": -15.7,
-  "total_fees_paid_eur": 41.440000000000055,
+  "total_fees_paid_eur": 41.56000000000005,
   "last_digest_date": "2027-01-01",
   "last_hold_email_ts": 1798814766.0799806,
   "cb_date": "2027-01-01",
