@@ -1,8 +1,23 @@
 {
   "initialized_at": "2026-07-29T08:35:00.000Z",
   "starting_capital_eur": 500,
-  "current_cash_eur": 416.35390311170227,
-  "positions": [],
+  "current_cash_eur": 323.74390311170225,
+  "positions": [
+    {
+      "symbol": "ETH-EUR",
+      "entry_time": "2027-01-02T14:16:08.413523+00:00",
+      "entry_price": 1428.64,
+      "current_price": 1428.64,
+      "peak_price": 1428.64,
+      "trough_price": 1428.64,
+      "value_eur": 92.52,
+      "initial_value_eur": 92.52,
+      "fee_paid": 0.09,
+      "tp1_done": false,
+      "invalidation": 1364.35,
+      "entry_reasoning": "15m shows oversold RSI (32.7) and BB%b at the lower band (-0.21); the 5m candle at 14:05 plunged to the band low with high volume and the next 5m candle rebounded, indicating a BB bounce aligned with the short\u2011term reversal."
+    }
+  ],
   "closed_trades": [
     {
       "symbol": "BTC-EUR",
@@ -2961,11 +2976,11 @@
       "reasoning": "The ETH\u2011EUR entry thesis is broken: 1d macro shows a down\u2011side bias, 5m has formed lower lows (44\u202f9\u202f0\u202f\u2192\u202f44\u202f5\u202f0) and lower highs, confirming structural weakness against the long position."
     }
   ],
-  "total_trades": 193,
+  "total_trades": 194,
   "win_rate": 39.37823834196891,
   "total_pnl_eur": -83.62000000000002,
   "total_pnl_percent": -16.73,
-  "total_fees_paid_eur": 41.860000000000056,
+  "total_fees_paid_eur": 41.95000000000006,
   "last_digest_date": "2027-01-02",
   "last_hold_email_ts": 1798897567.7011578,
   "cb_date": "2027-01-02",
